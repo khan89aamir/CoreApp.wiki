@@ -44,17 +44,14 @@ This method returns True or False based on the operation result.<br><br>
 
 you can use **GetOutputParmData** method , this method returns data Table containing all output parameter name and value.<br><br>
 **For Example :**
-                // Setting Input Parameter.<br>
-                ObjCon.SetStoreProcedureData("Gender", SqlDbType.NVarChar, textBox1.Text);<br>
-                ObjCon.SetStoreProcedureData("DeptID", SqlDbType.Int, textBox2.Text);<br>
-
-                // Setting Output Parameter.<br>
-                ObjCon.SetStoreProcedureData("MaleCount", SqlDbType.Int,null,clsConnection_DAL.ParamType.Output);<br>
-                ObjCon.SetStoreProcedureData("FemailCount", SqlDbType.Int, null, clsConnection_DAL.ParamType.Output);<br>
-
-                // Executing the store procedure<br>
-                DataTable dtEmployee=  ObjCon.ExecuteStoreProcedure_Get("SampleDb.[dbo].[spGetEmployeeCountByGender]");<br>
-             
-                // Fecting the full Output Parameter Values<br>
-                DataTable dataTable=  ObjCon.GetOutputParmData();<br>
+                 `// Setting Input Parameter.`<br>
+              `ObjCon.SetStoreProcedureData("Gender", SqlDbType.NVarChar, textBox1.Text);`<br>
+                `ObjCon.SetStoreProcedureData("DeptID", SqlDbType.Int, textBox2.Text);`<br><br>
+               `// Setting Output Parameter.`<br>
+                `ObjCon.SetStoreProcedureData("MaleCount", SqlDbType.Int,null,clsConnection_DAL.ParamType.Output);`<br>
+                `ObjCon.SetStoreProcedureData("FemailCount", SqlDbType.Int, null, clsConnection_DAL.ParamType.Output);`<br><br>
+               `// Executing the store procedure`<br>
+                `DataTable dtEmployee=  ObjCon.ExecuteStoreProcedure_Get("SampleDb.[dbo].[spGetEmployeeCountByGender]");`<br><br>
+                `// Fecting the full Output Parameter Values`<br>
+                `DataTable dataTable=  ObjCon.GetOutputParmData();`<br>
 
